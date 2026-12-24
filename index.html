@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Only files from this site may load: no trackers, no external music or fonts. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#050608">
+  <meta name="description" content="A little program. A lot of memories. Made just for you.">
+  <title>PROJECT: CHRISTMAS.exe</title>
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23ffd166' d='M8 1l2 5h5l-4 3 2 6-5-4-5 4 2-6-4-3h5z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script>
+</head>
+
+<body data-scene="boot">
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="hud">
+    <div aria-hidden="true">
+      <div>@christmas.exe</div>
+      <div>generation: <span id="hud-state">idle</span></div>
+    </div>
+    <div class="hud-right" aria-hidden="true">
+      <div>FPS: <span id="hud-fps">--</span></div>
+      <div>system: CHRISTMAS</div>
+      <div>t <span id="hud-time">0.00</span>s</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="stage">
+      <div class="scene-view">
+        <canvas id="tree" role="img"
+          aria-label="A spinning Christmas tree made of colourful characters, with a golden star, ornaments and gifts"></canvas>
+        <div class="readout" aria-hidden="true">
+          <div>rotation <b id="hud-rotation">0</b> deg</div>
+          <div>lights <b id="hud-lights">0</b></div>
+          <div>letters <b id="hud-count">0</b></div>
+        </div>
+        <button id="replay-tree" type="button">[R] replay</button>
+      </div>
+      <div class="caption">
+        <p class="greeting">MERRY CHRISTMAS</p>
+        <p class="sub">COUNTLESS MEMORIES. ONE CHRISTMAS.</p>
+        <div id="tree-prompt"></div>
+      </div>
+    </section>
+    <section class="panel" aria-label="Terminal">
+      <div class="window">
+        <div class="titlebar"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><span id="window-title" aria-hidden="true">initialize.exe</span>
+          <button id="lock-letter" type="button" hidden>🔒 Lock Letter / Return</button>
+        </div>
+        <div id="terminal" class="terminal"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bar">
+    <span class="title">PROJECT: CHRISTMAS.exe</span>
+    <div class="music" role="group" aria-label="Background music">
+      <button id="music-toggle" type="button" aria-pressed="false">♪ music: off</button>
+      <label id="volume-wrap">vol <input id="music-volume" type="range" min="0" max="100" value="50"
+          aria-label="Music volume"></label>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">This little program needs JavaScript. Please enable it and reload.</p>
+  </noscript>
+</body>
+
+</html>

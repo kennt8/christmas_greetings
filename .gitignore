@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+_site/
+
+# Never publish readable letters
+friends.json
+private/
+encrypt_letters.py
